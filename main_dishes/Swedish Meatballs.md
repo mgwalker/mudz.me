@@ -26,7 +26,7 @@ title: Swedish Meatballs
 * 1/2 cup flour
 * 2 cups beef stock
 * 2 cups whole milk
-* 1 Tablespoon dark soy sauce
+* 1 Tablespoon dark soy sauce or Worcestershire sauce
 * 2 Tablespoons lingonberry jam
 * Salt and black pepper, to taste
 
@@ -38,4 +38,4 @@ In a small skillet, melt the butter over medium-low heat. Add the onion and saut
 
 Heat the oil in a skillet over medium heat. In batches, sear the meatballs, then remove to a plate.
 
-Deglaze the pan with a small amount of beef stock, then add the butter. Once melted, whisk in the flour and cook, stirring frequently, 2 - 3 minutes. Gradually whisk in the remaining beef stock, followed by the milk, soy, and lingonberry jam. Bring to a simmer, then add the meatballs back into the pan. Reduce the heat to medium-low and simmer uncovered for 15 - 20 minutes. Remove from the heat and serve with buttered noodles
+Deglaze the pan with a small amount of beef stock, then add the butter. Once melted, whisk in the flour and cook, stirring frequently, 2 - 3 minutes. Gradually whisk in the remaining beef stock, followed by the milk, soy, and lingonberry jam. Bring to a simmer, then add the meatballs back into the pan. Reduce the heat to medium-low and simmer uncovered for 15 - 20 minutes. Remove from the heat, and serve with buttered noodles and lingonberry jam.
