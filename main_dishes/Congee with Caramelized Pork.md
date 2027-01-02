@@ -6,27 +6,27 @@ title: Congee with Caramelized Pork
 ## Ingredients
 
 * 2 Tablespoons oil, divided
-* 2 scallions, sliced
-* 1/2 cup sushi rice
-* 6 cups water
+* 3 scallions, sliced
+* 3/4 cup sushi rice
+* 8 cups water
 * 1/4 cup cilantro, minced
 
 ### Congee Spice
 
-* 1/2 teaspoon ground galangal
-* 1/2 teaspoon ground ginger
-* 1/2 teaspoon ground lemongrass
-* 1/2 teaspoon garlic powder
-* 1/8 teaspoon cayenne
+* 3/4 teaspoon ground galangal
+* 3/4 teaspoon ground ginger
+* 3/4 teaspoon ground lemongrass
+* 3/4 teaspoon garlic powder
+* 1/4 teaspoon cayenne
 
 ### Caramelized pork
 
-* 2 cloves black garlic
+* 3 cloves black garlic
 * 1/4 cup plus 1 Tablespoon water, divided
-* 10 ounces ground pork
-* 1/4 cup coconut palm sugar
-* 2 Tablespoons soy sauce
-* 2 teaspoons black rice vinegar
+* 1 pound ground pork
+* 1/2 cup coconut palm sugar
+* 1/4 cup soy sauce
+* 4 teaspoons black rice vinegar
 
 ### Fried Shallots
 
