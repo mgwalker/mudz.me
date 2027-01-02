@@ -7,7 +7,7 @@ title: Congee with Caramelized Pork
 
 * 2 Tablespoons oil, divided
 * 3 scallions, sliced
-* 3/4 cup sushi rice
+* 1 cup sushi rice
 * 8 cups water
 * 1/4 cup cilantro, minced
 
